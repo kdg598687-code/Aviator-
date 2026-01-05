@@ -1,0 +1,17 @@
+
+{
+  "short_name": "AviatorPro",
+  "name": "Aviator Pro Premium",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/3pYqW9d/qr-code.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0b0e11",
+  "background_color": "#0b0e11"
+}
